@@ -1,0 +1,17 @@
+﻿local_id;city_name_en;city_name_pl;country_code;voivodeship;wikidata_id
+1;Warsaw;Warszawa;PL;Mazowieckie;Q270
+2;Krakow;Kraków;PL;Małopolskie;Q72
+3;Lodz;Łódź;PL;Łódzkie;Q580
+4;Wroclaw;Wrocław;PL;Dolnośląskie;Q43448
+5;Poznan;Poznań;PL;Wielkopolskie;Q1799
+6;Gdansk;Gdańsk;PL;Pomorskie;Q262
+7;Szczecin;Szczecin;PL;Zachodniopomorskie;Q224
+8;Lublin;Lublin;PL;Lubelskie;Q2746
+9;Bialystok;Białystok;PL;Podlaskie;Q2634
+10;Katowice;Katowice;PL;Śląskie;Q3603
+11;Kielce;Kielce;PL;Świętokrzyskie;Q634
+12;Rzeszow;Rzeszów;PL;Podkarpackie;Q2747
+13;Olsztyn;Olsztyn;PL;Warmińsko-Mazurskie;Q1854
+14;Opole;Opole;PL;Opolskie;Q2833
+15;Zielona Gora;Zielona Góra;PL;Lubuskie;Q9038
+16;Bydgoszcz;Bydgoszcz;PL;Kujawsko-Pomorskie;Q2630
