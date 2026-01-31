@@ -32,21 +32,6 @@ KBpedia is a **comprehensive knowledge structure** that:
 
 ---
 
-## 🔗 Linked Open Data Principles
-
-### The 5-Star Model
-
-| Stars | Description |
-|-------|-------------|
-| ⭐ | Available on the web |
-| ⭐⭐ | Machine-readable format |
-| ⭐⭐⭐ | Non-proprietary format |
-| ⭐⭐⭐⭐ | Uses URIs for identification |
-| ⭐⭐⭐⭐⭐ | **Links to other data** |
-
-Our project achieves **5-star** LOD by linking to Wikidata!
-
----
 
 ## 📊 Our Dataset
 
